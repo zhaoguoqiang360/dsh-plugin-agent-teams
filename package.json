@@ -56,11 +56,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zhaoguoqiang/dsh-plugin-agent-teams.git"
+    "url": "git+https://github.com/zhaoguoqiang360/dsh-plugin-agent-teams.git"
   },
-  "homepage": "https://github.com/zhaoguoqiang/dsh-plugin-agent-teams#readme",
+  "homepage": "https://github.com/zhaoguoqiang360/dsh-plugin-agent-teams#readme",
   "bugs": {
-    "url": "https://github.com/zhaoguoqiang/dsh-plugin-agent-teams/issues"
+    "url": "https://github.com/zhaoguoqiang360/dsh-plugin-agent-teams/issues"
   },
-  "author": "zhaoguoqiang"
+  "author": "zhaoguoqiang360"
 }
