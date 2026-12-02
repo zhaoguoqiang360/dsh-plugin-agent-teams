@@ -1,0 +1,5 @@
+# herdr: run and coordinate persistent terminals and agents through herdr-core (`hc`),
+# and drive the Herdr window through `herdr-app`.
+- insert:
+    - id: plugin-agent-teams
+      name: 'dsh-plugin-agent-teams'

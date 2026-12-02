@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agent Teams",
+    "description": "在会话结束后依然存活的持久终端里运行程序与智能体，底层基于 herdr：启动、读取、操控、等待和结束终端，通过 SSH 访问其他机器，以及安排空间、标签页和面板。",
+    "detail": "docs/DETAIL.md"
+  }
+}

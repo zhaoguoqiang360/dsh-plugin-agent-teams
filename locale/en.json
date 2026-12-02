@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agent Teams",
+    "description": "Runs programs and agents in persistent terminals that outlive the session, built on herdr: start, read, steer, wait on and stop terminals, reach other machines over SSH, and arrange spaces, tabs and panes.",
+    "detail": "docs/DETAIL.md"
+  }
+}
